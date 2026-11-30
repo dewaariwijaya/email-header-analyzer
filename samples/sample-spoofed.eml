@@ -1,0 +1,21 @@
+From: Support Team <support@example-bank.com>
+To: Dewa <dewa@example.org>
+Subject: URGENT: Verify your account now
+Date: Mon, 30 Nov 2026 10:05:11 +0900
+Message-ID: <urgent-verify-7788@dodgy-mail.net>
+Reply-To: helpdesk@dodgy-mail.net
+Return-Path: <bounce@dodgy-mail.net>
+Authentication-Results: mx.example.org;
+    spf=fail smtp.mailfrom=dodgy-mail.net;
+    dkim=none;
+    dmarc=fail header.from=example-bank.com
+Received: from relay.dodgy-mail.net (relay.dodgy-mail.net [192.0.2.77])
+    by mx.example.org with ESMTP id xyz999
+    for <dewa@example.org>; Mon, 30 Nov 2026 10:05:12 +0900
+Received: from unknown (unknown [198.51.100.99])
+    by relay.dodgy-mail.net with SMTP id xyz998
+    for <dewa@example.org>; Mon, 30 Nov 2026 10:05:09 +0900
+Content-Type: text/plain; charset="utf-8"
+
+Dear customer, your account will be closed unless you verify it now.
+(Body not shown by the analyzer.)
