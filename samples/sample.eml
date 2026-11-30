@@ -1,0 +1,21 @@
+From: Alice Example <alice@example.com>
+To: Dewa <dewa@example.org>
+Subject: Quarterly report attached
+Date: Mon, 30 Nov 2026 09:12:45 +0900
+Message-ID: <20261130091245.12345@example.com>
+Return-Path: <alice@example.com>
+Authentication-Results: mx.example.org;
+    spf=pass smtp.mailfrom=example.com;
+    dkim=pass header.d=example.com;
+    dmarc=pass header.from=example.com
+Received: from mail.example.org (mail.example.org [203.0.113.10])
+    by mx.example.org with ESMTPS id abc123
+    for <dewa@example.org>; Mon, 30 Nov 2026 09:12:46 +0900
+Received: from laptop.example.com (laptop.example.com [198.51.100.23])
+    by mail.example.org with ESMTPSA id def456
+    for <dewa@example.org>; Mon, 30 Nov 2026 09:12:44 +0900
+Content-Type: text/plain; charset="utf-8"
+
+Hi Dewa,
+
+The quarterly report is attached. (Body not shown by the analyzer.)
